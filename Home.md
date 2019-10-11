@@ -47,7 +47,7 @@ Modern applications rely heavily on software written outside of your company whi
 # How to Run Application Inspector
 
 ## Overview
-The application is a client .NET tool that does not require elevated privilege's.  To run, simply use the standard dotnet command line to invoke i.e. dotnet ApplicationInspector.dll <command><options> or if you are on Windows ApplicationInspector.exe.  See readme or more. Application has built-in help.  There is no local database or network post from the application.  HTML report option may reference online stylesheet libraries.
+The application is a client .NET tool that does not require elevated privileges.  To run, simply use the standard dotnet command line to invoke i.e. dotnet ApplicationInspector.dll <command><options> or if you are on Windows ApplicationInspector.exe.  See readme or more. Application has built-in help.  There is no local database or network post from the application.  HTML report option may reference online stylesheet libraries.
 
 ### The basic steps for running are: 
 1. Download a component in compressed or uncompressed formats
