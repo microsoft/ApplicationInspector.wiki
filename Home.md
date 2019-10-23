@@ -18,7 +18,7 @@ Modern applications rely heavily on software written outside of your company whi
 * Mapping detected features to security requirements
 * True/false testing if specific features are present or not
 
-## Example Characteristics/Features Detection
+## Example Features Detection
 ### Control Flow
 * Dynamic Code Execution
 * Process Management
