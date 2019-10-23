@@ -50,7 +50,7 @@ modifiers can be used with all pattern types (see above).
 
 ### scopes
 **accepted values**: `code`, `html`, `comment`, `all`   
-Array that specifies what "part" of a source file the finding should be in. If left absent, DevSkim assumes the scope is `code`. The scopes are:
+Array that specifies what "part" of a source file the finding should be in. If left absent, the rules engine assumes the scope is `code`. The scopes are:
 * `code`: sections of a source file that represent executable logic of that language (i.e. that part of the file is NOT a comment, nor, in the case of some languages, is it embedded html)
 * `comment`: non-executable documentation that the devs leave in source code to explain the code to themselves or other devs (e.g. /*I am a comment */).  This scope is useful if setting up manual-review rules to spot comments like "To-do: add security".  
 * `html`: some languages, such as PHP, allow the intermingling of HTML and server side code within the same file.  providing a scope of html will scope any pattern to just the html portions of the source file (though not html written out via echo or similar response writer), whereas a scope of code will exclude any findings in those areas 
