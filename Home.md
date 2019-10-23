@@ -1,15 +1,21 @@
-# Welcome to the Application Inspector wiki!
+# Welcome to the Application Inspector Wiki!
 
-## Application Inspector Public Alpha Is Now Available 
-The project is well underway with basic functionality but is undergoing additional improvements to UI and rules in some cases to achieve the highest accuracy and to increase breadth.
+## Application Inspector Public Preview Is Now Available 
+The project is well underway with basic functionality and was presented at SecTor 2019 but is undergoing additional improvements to UI and rules in some cases to achieve the highest accuracy and to increase breadth.
 
-## Why Application Inspector	
+## Overview
+Welcome to the Microsoft Application Inspector Report. The tools primary value is to help validate purported source code component objectives against identifying patterns as well as detect feature changes between versions, including key security and privacy features. Imagine being able to detect a string library with an outbound network connection.
 
-Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code.  While other tools play an important role in automating detection of vulnerabilities but what about just answering the question what is in it?  Like say, a string library with an outbound network connection?  A well constructed and hidden backdoor can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level.
+## Unseen Threats
+A well constructed and hidden backdoor can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. Knowing what is in your software is the first step to making choices about what actions are appropriate before allowing it to be deployed in your own or customer environments. Unlike a typical source code static analyzer, 
+
+## Why It's Different	
+
+Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code.  While other tools play an important role in automating detection of vulnerabilities, Application Inspector helps to answer the question what is in it?  Application Inspector is judgement free, focusing instead on helping inform security and other scenarios by surfacing details that might otherwise go unnoticed. 
 
 # Core Features
 * Characterizing key features of source code
-* Detecting sudden feature changes in project versions
+* Detecting sudden feature changes between component versions
 * Mapping detected features to security requirements
 * True/false testing if specific features are present or not
 
