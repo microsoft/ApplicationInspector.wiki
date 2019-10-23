@@ -1,6 +1,6 @@
 # Welcome to the Application Inspector Wiki!
 
-## Application Inspector Public Preview Is Now Available 
+## Public Preview Is Now Available 
 The project is well underway with basic functionality and was presented at SecTor 2019 but is undergoing additional improvements to UI and rules in some cases to achieve the highest accuracy and to increase breadth.
 
 ## Overview
