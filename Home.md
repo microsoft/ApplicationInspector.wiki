@@ -1,7 +1,7 @@
 # Welcome to the Application Inspector Wiki!
 
 ## Public Preview Is Now Available 
-The project is well underway with basic functionality and was presented at SecTor 2019 but is undergoing additional improvements to UI and rules in some cases to achieve the highest accuracy and to increase breadth.
+The project is well underway with basic functionality and was presented at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/) but is undergoing additional improvements to UI and rules in some cases to achieve the highest accuracy and to increase breadth.
 
 ## Overview
 The tools primary value is to help validate purported source code component objectives against hundreds of feature identifying patterns as well as detecting feature changes between versions, including key security and privacy features. 
