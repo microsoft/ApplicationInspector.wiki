@@ -58,3 +58,13 @@ The application is a client .NET tool that does not require elevated privileges.
 1. Download a component in compressed or uncompressed formats
 2. Run ApplicationInspector pointing at the component source code and use the target command and report format options.
 
+# Customizing Application Inspector
+There are two primary ways to customize the content of the report results:
+* Customize Rules (feature pattern to scan for e.g. regex, language)
+* Customize Report (filter what features to display in the report output)
+
+## Customize Rules
+You may add/edit/remove default rules or patterns as needed.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See help for more and this wiki for how to on rules schema
+
+## Custom Report
+Application Inspector builds the HTML profile report section and json output dynamically around indicated preferred tags.  You may add/edit/remove feature groups by modifying the preferences\tagreportgroups.json file.  Simply update the patterns and icons indicated to adjust the report content to filter the results.
