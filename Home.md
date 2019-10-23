@@ -18,31 +18,31 @@ Modern applications rely heavily on software written outside of your company whi
 * Mapping detected features to security requirements
 * True/false testing if specific features are present or not
 
-# Example Characteristics/Features Detection
-## Control Flow
+## Example Characteristics/Features Detection
+### Control Flow
 * Dynamic Code Execution
 * Process Management
-## Cryptography
+### Cryptography
 * Encryption
 * Hashing
 * Secrets
 * Randomization
-## OS Operations
+### OS Operations
 * File System
 * Environment Variables
 * Network Operations
 * User Accounts
-## Data
+### Data
 * JSON/XML
 * Object Serialization
 * Secrets / Access Keys
 * Sensitive Data
 * SQL / ORM
-## Frameworks
+### Frameworks
 * Development
 * Testing
 * Dependencies
-## Service Providers
+### Service Providers
 * Cloud Services
  
 # Typical users
