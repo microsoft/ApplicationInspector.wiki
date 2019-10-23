@@ -66,12 +66,10 @@ Array of strings dictating what languages/files a rule should be run on.  If abs
 * Example: "applies_to": [ "objective-c" ]
 
 ### description
-Couple sentences/Paragraph describing the problem to help the dev understand the issue.  Should be just a summary, the longer details should go in the external guidance (pointed to in rule_info) 
-* Example: "description" : "strncpy is dangerous, as if the source contains 'n' or more characters, it will not null terminate the destination."
+Couple sentences/Paragraph describing the feature of interest e.g. Cryptography or File Delete
 
 ### rule_info
-The string name of a markdown file containing more info about the rule, e.g. DS101155.md. This has changed from the preview version schema, which was the full URL to the markdown file on github. Instead of providing the full URL, the base URL (e.g https://github.com/Microsoft/DevSkim/blob/master/guidance/ ) should be a setting that the user can control.  This will allow an organization to clone and customize the guidance, and point devskim at their own URL instead of always pointing to the general guidance on github.  Rules do not need unique rule_info. For example, there may be separate rules to flag MD5 usage in various programming languages, but all pointing to the same rule info file to describe why MD5 is bad and what to replace it with.
-* Example: "rule_info" : "DS197800.md"
+The string name of a markdown file containing more info about the rule, e.g. DS101155.md. This has changed from the preview version schema, which was the full URL to the markdown file on github. Instead of providing the full URL, the base URL should be a setting that the user can control.  This will allow an organization to clone and customize the guidance, and point devskim at their own URL instead of always pointing to the general guidance on github.  
 
 ### patterns
 Array of one or more Patterns \([[Pattern Object Schema]]\). If *any* of the patterns in the array find a match then one of two things happens.  If a conditions array (see below) is provided, that is then processed for further logic to determine a rule match.  If it is not provided, the rule matches
@@ -82,5 +80,4 @@ Optional Array of one or more Conditions \([[Condition Object Schema]]\) used to
 * Example: "conditions" : [{"pattern" :  {"pattern": "xmlns","type": "regex", "scopes": ["code"], "_comment": ""}, "negate_finding": true,"_comment": ""  } ]
 
 ### _comment
-Optional string to allow the author of a rule to leave comments or notes to others reading the json file, providing a place to explain things like complicated regex logic, since the json format doesn't provide native comment syntax
-* Example: "_comment" : "overriding default MD5 rule to provide objective-c specific fixits"
+Optional string to allow the author of a rule to leave comments or notes to others reading the json file, providing a place to explain things like complicated regex logic, since the json format doesn't provide native comment syntax.
