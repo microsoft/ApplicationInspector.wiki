@@ -49,6 +49,8 @@ A well constructed and hidden backdoor can go undetected by a tool that is only 
 ### Service Providers
 * Cloud Services
 
+To see a complete set of unique 'tags' supported for feature identification, use the exporttags command or simply review the default ruleset under the /rules folder.
+
 # Typical users
 * DevOps Engineers - View source code characteristics at a feature level to determine if a component contains only what is expected.  Use to compare and find alternates to identify sudden and unexpected feature changes of significance.
 * IT Security Auditors - Evaluate risk presented when third-party software is included in solution source.
