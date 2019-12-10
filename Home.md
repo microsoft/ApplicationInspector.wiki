@@ -4,7 +4,9 @@
 The project is in Beta with a general release planned for 12/14/19.  It was presented at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/) and has undergone improvements to UI, features and rules to achieve the highest accuracy and to increase breadth for detection.
 
 ## Overview
-Application Inspector's primary value is to identify source code features in a systematic and scalable way to help validate purported component objectives for greater illumination of what is really in the code.  This has several benefits including increased ability to select components with only the expected features/behavior but to detect changes that are introduced across versions of a given project.  Knowing what is in your software is the first step to making choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. The tool has identifying patterns for general features about how it is constructed like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
+Application Inspector's primary value is to identify source code features in a systematic and scalable way to help validate purported component objectives for greater illumination of what is really in the code.  This has several benefits including increased ability to select components with only the expected features/behavior but to detect changes that are introduced across versions of a given project.  
+
+Knowing what is in your software is the first step to making choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. The tool has identifying patterns for general features about how it is constructed like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
 
 ## Unseen Threats
 A well constructed and hidden backdoor can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. 
