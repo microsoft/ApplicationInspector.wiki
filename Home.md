@@ -58,7 +58,7 @@ To see a complete set of unique 'tags' supported for feature identification, use
 # How to Run Application Inspector
 
 ## Overview
-The application is a client .NET Core based tool so it will run on Windows, Linux or macOS and does not require elevated privileges and there is no local database or network communications or telemetry.  To run it , simply use the standard dotnet command line to invoke i.e. dotnet ApplicationInspector.dll if you are on a Linux or macOS system or if you are on Windows ApplicationInspector.exe.  See the readme or more on command options or the built-in help. 
+The application is a client .NET Core based tool so it will run on Windows, Linux or macOS and does not require elevated privileges and there is no local database or network communications or telemetry.  To run it , simply use the standard dotnet command line to invoke i.e. dotnet ApplicationInspector.dll if you are on a Linux or macOS system or if you are on Windows AppInspector.exe.  See the readme or more on command options or the built-in help. 
 
 ### The basic steps for running are: 
 1. Download a component in compressed or uncompressed formats
