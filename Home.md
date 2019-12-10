@@ -8,11 +8,13 @@ Application Inspector's primary value is to identify source code features in a s
 
 Knowing what is in your software is the first step to making choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. The tool has identifying patterns for general features about how it is constructed like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
 
-## Unseen Threats
-A well constructed and hidden backdoor can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. 
-
 ## Why It's Different	
-Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code for you saving significant time from performing this manually.  While other tools play an important role in automating detection of vulnerabilities, Application Inspector helps to answer the question what is in it?  Application Inspector is judgement free, focusing instead on helping inform security and other scenarios by surfacing details that might otherwise go unnoticed. 
+Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code for you saving significant time from performing this manually.  
+
+While other tools play an important role in automating detection of vulnerabilities, Application Inspector helps to answer the question what is in it?  Application Inspector is judgement free, focusing instead on helping inform security and other scenarios by surfacing details that might otherwise go unnoticed. 
+
+### Unseen Threats
+A well constructed and hidden backdoor can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. 
 
 # Core Features
 * Characterizing key features of source code
@@ -46,7 +48,7 @@ Modern applications rely heavily on software written outside of your company whi
 * Dependencies
 ### Service Providers
 * Cloud Services
- 
+
 # Typical users
 * DevOps Engineers - View source code characteristics at a feature level to determine if a component contains only what is expected.  Use to compare and find alternates to identify sudden and unexpected feature changes of significance.
 * IT Security Auditors - Evaluate risk presented when third-party software is included in solution source.
@@ -54,7 +56,7 @@ Modern applications rely heavily on software written outside of your company whi
 # How to Run Application Inspector
 
 ## Overview
-The application is a client .NET tool that does not require elevated privileges.  To run, simply use the standard dotnet command line to invoke i.e. dotnet ApplicationInspector.dll <command><options> or if you are on Windows ApplicationInspector.exe.  See readme or more. Application has built-in help.  There is no local database or network post from the application.  HTML report option may reference online stylesheet libraries.
+The application is a client .NET Core based tool so it will run on Windows, Linux or macOS and does not require elevated privileges and there is no local database or network communications or telemetry.  To run it , simply use the standard dotnet command line to invoke i.e. dotnet ApplicationInspector.dll if you are on a Linux or macOS system or if you are on Windows ApplicationInspector.exe.  See the readme or more on command options or the built-in help. 
 
 ### The basic steps for running are: 
 1. Download a component in compressed or uncompressed formats
@@ -65,8 +67,8 @@ There are two primary ways to customize the content of the report results:
 * Custom Rules (feature pattern to scan for e.g. regex, language)
 * Custom Report (filter what features to display in the report output)
 
-## Customize Rules
-You may add/edit/remove default rules or patterns as needed.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See help for more and this wiki for how to on rules schema
+## Custom Rules
+You may add/edit/remove default rules or patterns as needed.  We've worked hard to identify a large default starting set for the first release.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See help for more and this wiki for how to on rules schema
 
 ## Custom Report
 Application Inspector builds the HTML profile report section and json output dynamically around indicated preferred tags found in the preferences\tagreportgroups.json file.  Simply update the patterns and icons indicated to adjust the report content to filter the results.
