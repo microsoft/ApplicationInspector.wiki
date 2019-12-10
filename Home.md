@@ -36,18 +36,23 @@ A well constructed and hidden backdoor can go undetected by a tool that is only 
 * Environment Variables
 * Network Operations
 * User Accounts
+* Windows Registry
 ### Data
-* JSON/XML
-* Object Serialization
+* JSON/XML 
 * Secrets / Access Keys
-* Sensitive Data
+* Sensitive Personal Data
 * SQL / ORM
+### Data Handling
+* Object Serialization (XML/JSON)
+* Flash, PDF, Silverlight
+* Audio/Video Media Use or Parsing
+* Bluetooth, Cellular, RPC
 ### Frameworks
 * Development
 * Testing
 * Dependencies
 ### Service Providers
-* Cloud Services
+* Cloud Services (Data Storage, Applications, Social Media)
 
 To see a complete set of unique 'tags' supported for feature identification, use the exporttags command or simply review the default ruleset under the /rules folder.
 
