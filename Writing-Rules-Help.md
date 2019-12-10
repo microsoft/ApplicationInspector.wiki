@@ -1,1 +1,0 @@
-We've defined a large set of rules that enable Application Inspector to identify component features using regex values.  You may find need to add to or edit the default rules and this section will help you do just that.
