@@ -1,21 +1,21 @@
 # Welcome to the Application Inspector Wiki!
 
-## Public Preview Is Now Available 
-The project is well underway with basic functionality and was presented at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/) but is undergoing additional improvements to UI and rules in some cases to achieve the highest accuracy and to increase breadth.
+## Public Beta Is Now Available 
+The project is in Beta with a general release planned for 12/14/19.  It was presented at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/) and has undergone improvements to UI, features and rules to achieve the highest accuracy and to increase breadth for detection.
 
 ## Overview
-The tools primary value is to help validate purported source code component objectives against hundreds of feature identifying patterns as well as detecting feature changes between versions, including key security and privacy features. 
+Application Inspector's primary value is to identify source code features in a systematic and scalable way to help validate purported component objectives for greater illumination of what is really in the code.  This has several benefits including increased ability to select components with only the expected features/behavior but to detect changes that are introduced across versions of a given project.  Knowing what is in your software is the first step to making choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. The tool has identifying patterns for general features about how it is constructed like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
 
 ## Unseen Threats
-A well constructed and hidden backdoor can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. Knowing what is in your software is the first step to making choices about what actions are appropriate before allowing it to be deployed in your own or customer environments. Unlike a typical source code static analyzer, 
+A well constructed and hidden backdoor can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. 
 
 ## Why It's Different	
-Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code.  While other tools play an important role in automating detection of vulnerabilities, Application Inspector helps to answer the question what is in it?  Application Inspector is judgement free, focusing instead on helping inform security and other scenarios by surfacing details that might otherwise go unnoticed. 
+Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code for you saving significant time from performing this manually.  While other tools play an important role in automating detection of vulnerabilities, Application Inspector helps to answer the question what is in it?  Application Inspector is judgement free, focusing instead on helping inform security and other scenarios by surfacing details that might otherwise go unnoticed. 
 
 # Core Features
 * Characterizing key features of source code
 * Detecting sudden feature changes between component versions
-* Mapping detected features to security requirements
+* Mapping detected features to security requirements (enabling-only)
 * True/false testing if specific features are present or not
 
 ## Example Features Detection
@@ -56,15 +56,15 @@ The application is a client .NET tool that does not require elevated privileges.
 
 ### The basic steps for running are: 
 1. Download a component in compressed or uncompressed formats
-2. Run ApplicationInspector pointing at the component source code and use the target command and report format options.
+2. Run Application Inspector pointing at the component source code, specifying the command, report format and other options.
 
 # Customizing Application Inspector
 There are two primary ways to customize the content of the report results:
-* Customize Rules (feature pattern to scan for e.g. regex, language)
-* Customize Report (filter what features to display in the report output)
+* Custom Rules (feature pattern to scan for e.g. regex, language)
+* Custom Report (filter what features to display in the report output)
 
 ## Customize Rules
 You may add/edit/remove default rules or patterns as needed.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See help for more and this wiki for how to on rules schema
 
 ## Custom Report
-Application Inspector builds the HTML profile report section and json output dynamically around indicated preferred tags.  You may add/edit/remove feature groups by modifying the preferences\tagreportgroups.json file.  Simply update the patterns and icons indicated to adjust the report content to filter the results.
+Application Inspector builds the HTML profile report section and json output dynamically around indicated preferred tags found in the preferences\tagreportgroups.json file.  Simply update the patterns and icons indicated to adjust the report content to filter the results.
