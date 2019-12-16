@@ -4,7 +4,9 @@
 The project general release 1.0 was on 12/16/19.  It was presented at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/).
 
 ## Overview
-Application Inspector's primary objective is to identify source code features in a systematic and scalable way.  This enables developer and security professionals to validate purported component objectives e.g. a string padding library only does what it says.  Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code for you saving significant time from performing this manually.  
+Application Inspector's primary objective is to identify source code features in a systematic and scalable way.  This enables developer and security professionals to validate purported component objectives e.g. a string padding library only does what it says.  
+
+Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code for you saving significant time from performing this manually.  
 
 Knowing what is in your software is the first step to making key choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. The tool includes hundreds of default identifying patterns for detecting general features like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
 
