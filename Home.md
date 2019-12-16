@@ -1,26 +1,24 @@
 # Welcome to the Application Inspector Wiki!
 
-## Public Beta Is Now Available 
-The project is in Beta with a general release planned for 12/14/19.  It was presented at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/) and has undergone improvements to UI, features and rules to achieve the highest accuracy and to increase breadth for detection.
+## Public General Release Is Now Available 
+The project general release 1.0 was on 12/16/19.  It was presented at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/).
 
 ## Overview
-Application Inspector's primary value is to identify source code features in a systematic and scalable way to help validate purported component objectives for greater illumination of what is really in the code.  This has several benefits including increased ability to select components with only the expected features/behavior but to detect changes that are introduced across versions of a given project.  
+Application Inspector's primary objective is to identify source code features in a systematic and scalable way.  This enables developer and security professionals to validate purported component objectives e.g. a string padding library only does what it says.  Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code for you saving significant time from performing this manually.  
 
-Knowing what is in your software is the first step to making choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. The tool has identifying patterns for general features about how it is constructed like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
+Knowing what is in your software is the first step to making key choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. The tool includes hundreds of default identifying patterns for detecting general features like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
 
 ## Why It's Different	
-Modern applications rely heavily on software written outside of your company which comes with risks.  Application Inspector can help you identify interesting characteristics of an application by examining source code for you saving significant time from performing this manually.  
-
-While other tools play an important role in automating detection of vulnerabilities, Application Inspector helps to answer the question what is in it?  Application Inspector is judgement free, focusing instead on helping inform security and other scenarios by surfacing details that might otherwise go unnoticed. 
+While other tools play an important role in automating detection of vulnerabilities and poor security or other coding practices, Application Inspector helps to answer the question what is in it?  Application Inspector is judgement free, focusing instead on helping inform security and other scenarios by surfacing details that might otherwise go unnoticed. It does not take the place of a security code review or security static analyzer but plays a different role altogether in a highly automated driven development world.
 
 ### Unseen Threats
-A well constructed and hidden backdoor can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. 
+Well constructed and hidden backdoors can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. 
 
 # Core Features
 * Characterizing key features of source code
 * Detecting sudden feature changes between component versions
 * Mapping detected features to security requirements (enabling-only)
-* True/false testing if specific features are present or not
+* True/false testing for specific features vs entire set
 
 ## Example Features Detection
 ### Control Flow
@@ -54,7 +52,7 @@ A well constructed and hidden backdoor can go undetected by a tool that is only 
 ### Service Providers
 * Cloud Services (Data Storage, Applications, Social Media)
 
-To see a complete set of unique 'tags' supported for feature identification, use the exporttags command or simply review the default ruleset under the /rules folder.
+To see a complete set of unique 'tags' supported for feature identification, use the 'exporttags' command or simply review the default ruleset under the /rules/default folder.
 
 # Typical users
 * DevOps Engineers - View source code characteristics at a feature level to determine if a component contains only what is expected.  Use to compare and find alternates to identify sudden and unexpected feature changes of significance.
@@ -78,4 +76,4 @@ There are two primary ways to customize the content of the report results:
 You may add/edit/remove default rules or patterns as needed.  We've worked hard to identify a large default starting set for the first release.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See help for more and this wiki for how to on rules schema
 
 ## Custom Report
-Application Inspector builds the HTML profile report section and json output dynamically around indicated preferred tags found in the preferences\tagreportgroups.json file.  Simply update the patterns and icons indicated to adjust the report content to filter the results.
+Application Inspector builds both an HTML output.html report and output.json report files which are organized dynamically around indicated preferred tags found in the preferences\tagreportgroups.json file.  To customize the report, simply update the patterns and icons indicated to adjust the report content to filter the results.
