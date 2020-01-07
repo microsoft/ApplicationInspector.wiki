@@ -1,7 +1,7 @@
 # Welcome to the Application Inspector Wiki!
 
 ## Public General Release Is Now Available 
-The project general release 1.0 was on 12/16/19.  It was presented at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/).
+The project general release 1.0 was on 12/16/19.  It was first presented publicly at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/).
 
 ## Overview
 Application Inspector's primary objective is to identify source code features in a systematic and scalable way not found elsewhere in typical static analyzers.  This enables developer and security professionals to validate purported component objectives e.g. a string padding library only does what it says.  
@@ -10,11 +10,13 @@ Modern applications rely heavily on software written outside of your company whi
 
 Knowing what is in your software is the first step to making key choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. Our tool includes hundreds of default identifying patterns for detecting general features like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
 
-By default Application Inspector generates a browser based output illustrates the features, project summary and meta-data.  It also supports JSON and TEXT output format options.
+By default Application Inspector generates a browser based output for illustrating the features, project summary and meta-data detected.  It also supports JSON and TEXT output format options.
 
-![AppInspector-Summary](https://user-images.githubusercontent.com/47648296/71857392-3aef1580-309c-11ea-92f8-0a925b04cf4c.png)
+![AppInspector-Features](https://user-images.githubusercontent.com/47648296/71859552-2dd62480-30a4-11ea-9803-fa9bdb304fd7.png)
 
-![AppInspector-Features](https://user-images.githubusercontent.com/47648296/71857391-3a567f00-309c-11ea-9175-bab7989aa77c.png)
+Additionally, it includes a confidence indicator (and filter) as well as the ability to drill down to the code file area where the match was found.
+
+![AppInspector-FeaturesExp](https://user-images.githubusercontent.com/47648296/71859554-2dd62480-30a4-11ea-8ee5-06b2a0d08d24.png)
 
 ## Why It's Different	
 While other tools play an important role in automating detection of vulnerabilities and poor security or other coding practices, Application Inspector helps to answer the question what is in it?  Application Inspector is judgement free, focusing instead on helping inform security and other scenarios by surfacing details that might otherwise go unnoticed. 
