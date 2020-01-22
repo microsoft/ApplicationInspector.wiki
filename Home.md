@@ -12,7 +12,7 @@ Knowing what is in your software is the first step to making key choices about w
 
 By default Application Inspector generates a browser based output for illustrating the features, project summary and meta-data detected.  It also supports JSON and TEXT output format options.
 
-![AppInspector-Features](https://user-images.githubusercontent.com/47648296/71859552-2dd62480-30a4-11ea-9803-fa9bdb304fd7.png)
+![AppInspector-Features](https://user-images.githubusercontent.com/47648296/72893326-9c82c700-3ccd-11ea-8944-9831ea17f3e0.png)
 
 Additionally, it includes a confidence indicator (and filter) as well as the ability to drill down to the code file area where the match was found.
 
