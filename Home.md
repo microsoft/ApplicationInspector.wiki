@@ -1,7 +1,7 @@
 # Welcome to the Application Inspector Wiki!
 
 ## Public General Release Is Now Available 
-The project general release 1.0 was on 12/16/19.  It was first presented publicly at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/).
+The first project general release (1.0) was on 12/16/19.  It was previously presented for the first time at [SecTor 2019](https://sector.ca/sessions/using-static-and-runtime-analysis-to-understand-third-party-applications/).
 
 ## Overview
 Application Inspector's primary objective is to identify source code features in a systematic and scalable way not found elsewhere in typical static analyzers.  This enables developer and security professionals to validate purported component objectives e.g. a string padding library only does what it says.  
