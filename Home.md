@@ -88,4 +88,4 @@ There are two primary ways to customize the content of the report results:
 You may add/edit/remove default rules or patterns as needed.  We've worked hard to identify a large default starting set for the first release.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See help for more and this wiki for how to on rules schema
 
 ## Custom Report
-Application Inspector builds both an HTML output.html report and output.json report files which are organized dynamically around indicated preferred tags found in the preferences\tagreportgroups.json file.  To customize the report, simply update the patterns and icons indicated to adjust the report content to filter the results.
+Application Inspector builds both an HTML output.html report and output.json report files which are organized dynamically around indicated preferred tags found in the preferences\tagreportgroups.json file.  To customize the report, see [Customized Reports](https://github.com/microsoft/ApplicationInspector/wiki/7.-Customized-Reports)
