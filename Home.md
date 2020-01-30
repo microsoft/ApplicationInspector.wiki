@@ -14,7 +14,9 @@ Knowing what is in your software is the first step to making key choices about w
 
 Application Inspector will scan projects with supported languages including projects with **mixed** [languages](https://github.com/microsoft/ApplicationInspector/wiki/2.1-Field:-applies_to-(languages-support)) i.e. those that contain multiple languages in the same directory or sub-directories for well-known identifying features.
 
-By default Application Inspector generates a browser based report for visually illustrating the features with a drill down capability to review the code section for the detection as well as a project summary and meta-data detected.  It also supports JSON and TEXT output format options for piping into a database for additional search and reporting options.
+By default Application Inspector generates a browser based report for visually illustrating the detected features with a drill down capability to review the code section, a project summary reporting languages used and other meta-data.  
+
+It also supports JSON and TEXT output format options for piping into a database for additional search and reporting options.
 
 ![AppInspector-Features](https://user-images.githubusercontent.com/47648296/72893326-9c82c700-3ccd-11ea-8944-9831ea17f3e0.png)
 
