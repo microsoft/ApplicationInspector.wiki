@@ -10,7 +10,7 @@ Modern applications rely heavily on software written outside of your company whi
 
 Knowing what is in your software is the first step to making key choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. Our tool includes hundreds of default identifying patterns for detecting general features like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
 
-By default Application Inspector generates a browser based output for illustrating the features, project summary and meta-data detected.  It also supports JSON and TEXT output format options.
+Application Inspector will scan projects with supported and **mixed** [languages](https://github.com/microsoft/ApplicationInspector/wiki/2.1-Field:-applies_to-(languages-support)) i.e. those that contain multiple languages in the same directory or sub-directories.  By default Application Inspector generates a browser based output for illustrating the features, project summary and meta-data detected.  It also supports JSON and TEXT output format options.
 
 ![AppInspector-Features](https://user-images.githubusercontent.com/47648296/72893326-9c82c700-3ccd-11ea-8944-9831ea17f3e0.png)
 
@@ -85,7 +85,7 @@ There are two primary ways to customize the content of the report results:
 * Custom Report (filter what features to display in the report output)
 
 ## Custom Rules
-You may add/edit/remove default rules or patterns as needed.  We've worked hard to identify a large default starting set for the first release.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See help for more and this wiki for how to on rules schema
+We've worked hard to identify a large default starting set for the first release.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See this wiki for more on [Rules](https://github.com/microsoft/ApplicationInspector/wiki/1.-Writing-Rules) definition.
 
 ## Custom Reports
 Application Inspector builds both an HTML output.html report and output.json report files which are organized dynamically around indicated preferred tags found in the preferences files.  To customize a report, see [Customized Reports](https://github.com/microsoft/ApplicationInspector/wiki/7.-Customized-Reports)
