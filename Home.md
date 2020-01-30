@@ -10,6 +10,8 @@ Modern applications rely heavily on software written outside of your company whi
 
 Knowing what is in your software is the first step to making key choices about what actions are appropriate before allowing it to be deployed in your own or to customer environments. Our tool includes hundreds of default identifying patterns for detecting general features like frameworks used, file I/O, OS API's as well as the ability to detect key security and privacy features of a component. 
 
+## A Quick Look 
+
 Application Inspector will scan projects with supported and **mixed** [languages](https://github.com/microsoft/ApplicationInspector/wiki/2.1-Field:-applies_to-(languages-support)) i.e. those that contain multiple languages in the same directory or sub-directories.  By default Application Inspector generates a browser based output for illustrating the features, project summary and meta-data detected.  It also supports JSON and TEXT output format options.
 
 ![AppInspector-Features](https://user-images.githubusercontent.com/47648296/72893326-9c82c700-3ccd-11ea-8944-9831ea17f3e0.png)
@@ -27,7 +29,7 @@ Note: It does not take the place of a security code review or security static an
 Well constructed and hidden backdoors can go undetected by a tool that is only looking for poor security programming practices because it doesn’t look at context at a feature level. 
 
 # Core Features
-* Characterizing key features of source code
+* Characterizing key features of source code including **privacy impacting data use**
 * Detecting sudden feature changes between component versions
 * Mapping detected features to security requirements (enabling-only)
 * True/false testing for specific features vs entire set
