@@ -91,7 +91,7 @@ There are two primary ways to customize the content of the report results:
 * Custom Report (filter what features to display in the report output)
 
 ## Custom Rules
-We've worked hard to identify a large default starting set for the first release.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See this wiki for more on [Rules](https://github.com/microsoft/ApplicationInspector/wiki/1.-Writing-Rules) definition.
+We've worked hard to identify a large default starting set for the first release.  You can also add your own rules in a separate path to the default set and retain the default set or exclude them using command line options.  See this wiki for more on [Rules](https://github.com/microsoft/ApplicationInspector/wiki/1.-Understanding-Rules) and how to customize if needed.
 
 ## Custom Reports
-Application Inspector builds both an HTML output.html report and output.json report files which are organized dynamically around indicated preferred tags found in the preferences files.  To customize a report, see [Customized Reports](https://github.com/microsoft/ApplicationInspector/wiki/7.-Customized-Reports)
+Application Inspector builds both an HTML output.html report and output.json report files which are organized dynamically around indicated preferred tags found in the preferences files.  To customize a report, see [Customized Reports](https://github.com/microsoft/ApplicationInspector/wiki/6.-Customized-Reports)
