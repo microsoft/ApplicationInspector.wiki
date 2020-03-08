@@ -39,38 +39,49 @@ Well constructed and hidden backdoors can go undetected by a tool that is only l
 * True/false testing for specific features vs entire set
 
 ## Example Features Detection
+### AuthN/AuthZ
+* Oauth, Microsoft Identity, Google
+* LDAP, Kerberos, NTLM, SAML
+* Claims, RBAC
 ### Control Flow
 * Dynamic Code Execution
 * Process Management
 ### Cryptography
-* Encryption
-* Hashing
+* Encryption (AES, DES, 3DES, many more)
+* Hashing (SHA1,SHA2,SHA3,PBKDF,Blowfish, many more)
 * Secrets
+* PKI Operations (create cert, signing, client auth)
+* Protocols (TLS,SSL,SSH, many more)
 * Randomization
 ### OS Operations
-* File System
+* File System (read/write)
 * Environment Variables
-* Network Operations
-* User Accounts
-* Windows Registry
+* Network Operations (http,RPC,modem,bios,others
+* User Accounts (create,delete)
+* Windows Registry (create,write,delete)
 ### Data
-* JSON/XML 
+* JSON/XML/Active Content
+* Object Deserialization
 * Secrets / Access Keys
-* Sensitive Personal Data
+* Sensitive Data (PII, Financial)
 * SQL / ORM
 ### Data Handling
 * Object Serialization (XML/JSON)
 * Flash, PDF, Silverlight
 * Audio/Video Media Use or Parsing
 * Bluetooth, Cellular, RPC
-### Frameworks
-* Development
-* Testing
+### Build 
+* Dev/Test Frameworks
+* Containers
 * Dependencies
+* Platform/Build Targets/App Type
+* Open Source Use
 ### Service Providers
-* Cloud Services (Data Storage, Applications, Social Media)
+* Cloud Services (hosting, data storage, apps)
+* Social Media, Source Repos, CI/CD
+* Telemetry
 
-To see a complete set of unique 'tags' supported for feature identification, use the 'exporttags' command or simply review the default ruleset under the /rules/default folder.
+To see a complete set of unique 'tags' supported for feature identification, see the [tags](https://github.com/microsoft/ApplicationInspector/wiki/2.2-Field:-tags-(features)) of this wiki, or use the 'exporttags' command.
 
 # Typical users
 * DevOps Engineers - View source code characteristics at a feature level to determine if a component contains only what is expected.  Use to compare and find alternates to identify sudden and unexpected feature changes of significance.
