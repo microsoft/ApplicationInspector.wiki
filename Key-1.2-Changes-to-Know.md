@@ -12,7 +12,7 @@ A list of the change highlights follows.
 **Overall Code Structure**
 * Refactoring+rework for technical debt getting to 1.0 eliminating unused code, renaming, moving to isolate to right project
 * Object results-based support for NuGet callers rather than json/text strings
-* New support for First/Best match options for results (best match elevates higher confidence value matches)
+* **New support for First/Best** match options for results. Best match is the new default when the arg "Allow Duplicates" is false, and will search for a higher confidence match if there is one, whereas First match is used to simply determine true/false whether a rule/tag is present.
 * Separation of CLI vs Operation argument options
 * All file output format and writers moved to CLI project
 * Cleaner isolation of functionality and readability
