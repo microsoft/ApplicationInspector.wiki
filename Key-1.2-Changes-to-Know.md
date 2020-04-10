@@ -41,5 +41,3 @@ Detailed Code Changes
 * RulesEngine Module
 * Added support for First vs Best match (perf/quality) with AllowDuplicates option
 
-**Security**
-* Check for log path being used to overwrite non app log file
